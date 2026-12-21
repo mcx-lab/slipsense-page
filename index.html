@@ -5,28 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
   <meta name="title" content="SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots - Iris Szu-Yao Liu, Chien Chern Cheah, Meng Yee Michael Chuah">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
   <meta name="description" content="SlipSense: online force-based slip detection for quadruped robots using a lightweight multimodal sensorized foot and an LSTM model, deployed on a Unitree Go1.">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
   <meta name="keywords" content="legged robots, slip detection, quadruped, force sensing, multimodal sensing, sensorized foot, LSTM, ICRA">
-  <!-- TODO: List all authors -->
   <meta name="author" content="Iris Szu-Yao Liu, Chien Chern Cheah, Meng Yee Michael Chuah">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
+  <meta property="og:site_name" content="SlipSense">
   <meta property="og:title" content="SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots">
-  <!-- TODO: Same as description above -->
   <meta property="og:description" content="SlipSense: online force-based slip detection for quadruped robots using a lightweight multimodal sensorized foot and an LSTM model, deployed on a Unitree Go1.">
-  <!-- TODO: Replace with your actual website URL -->
   <meta property="og:url" content="https://mcx-lab.github.io/slipsense-page/">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
   <meta property="og:image" content="https://mcx-lab.github.io/slipsense-page/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,15 +30,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
   <meta name="twitter:title" content="SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots">
-  <!-- TODO: Same as description above -->
   <meta name="twitter:description" content="SlipSense: online force-based slip detection for quadruped robots using a lightweight multimodal sensorized foot and an LSTM model, deployed on a Unitree Go1.">
-  <!-- TODO: Same as social preview image above -->
   <meta name="twitter:image" content="https://mcx-lab.github.io/slipsense-page/static/images/social_preview.png">
   <meta name="twitter:image:alt" content="SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots">
 
@@ -79,7 +63,6 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
 
 
-  <!-- TODO: Replace with your paper title and authors -->
   <title>SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots</title>
   
   <!-- Favicon and App Icons -->
@@ -91,15 +74,11 @@
   <link rel="stylesheet" href="static/css/index.css">
   
   <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   
   <!-- Fallback for browsers that don't support preload -->
   <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
     <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   </noscript>
@@ -111,8 +90,6 @@
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
   
   <!-- Structured Data for Academic Papers -->
@@ -158,20 +135,6 @@
   }
   </script>
   
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
-  }
-  </script>
 </head>
 <body>
 
@@ -181,70 +144,20 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <main id="main-content">
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
             <h1 class="title is-1 publication-title">SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots</h1>
             <div class="is-size-5 publication-authors">
-              <!-- TODO: add personal page links (href) for each author -->
               <span class="author-block">
-                <a href="#" target="_blank">Iris Szu-Yao Liu</a><sup>1,2</sup>,</span>
+                <a href="https://scholar.google.com/citations?user=PnUFTRsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Iris Szu-Yao Liu</a><sup>1,2</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Chien Chern Cheah</a><sup>1</sup>,</span>
+                Chien Chern Cheah<sup>1</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Meng Yee Michael Chuah</a><sup>2</sup>
+                Meng Yee Michael Chuah<sup>2</sup>
               </span>
             </div>
 
